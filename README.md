@@ -1,5 +1,7 @@
 # Aphasia Aid
 
+**Author:** Prashorst (Eric) Meas
+
 A local-first web app (installable PWA) for people with aphasia or speech impairment, and the therapists/carers who support them. Includes an AI conversation companion (Claude) and on-device camera understanding of gestures and expression.
 
 ## What it does
@@ -43,7 +45,7 @@ The API key lives only on the server. The browser talks to `/api/chat` and `/api
 
 ### AI details
 
-- Model: Claude Opus 5 (`claude-opus-5`), low effort for fast turn-taking, structured JSON replies, and Anthropic's server-side refusal fallbacks enabled so a safety decline is retried on a suitable model instead of stalling the conversation.
+- Model: Claude Opus 5.5 (`claude-opus-5-5`), low effort for fast turn-taking, structured JSON replies, and Anthropic's server-side refusal fallbacks enabled so a safety decline is retried on a suitable model instead of stalling the conversation.
 - The system prompt encodes supported-conversation techniques for aphasia: one idea per sentence, one question at a time, yes/no or either/or when struggling, never correcting, repeating back correct words, no medical advice, stopping on distress.
 - Camera processing uses `@mediapipe/tasks-vision` (gesture recognizer + face landmarker with blendshapes), served from `public/models` and `public/wasm` so it works offline after first load.
 
