@@ -21,8 +21,9 @@ export const GESTURE_MAP: Record<string, { label: string; phrase: string }> = {
   ILoveYou: { label: 'Love you', phrase: 'I love you.' },
 }
 
-const MODEL_BASE = '/models'
-const WASM_BASE = '/wasm'
+const ASSET_BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+const MODEL_BASE = `${ASSET_BASE}/models`
+const WASM_BASE = `${ASSET_BASE}/wasm`
 const FPS = 12
 const DEBOUNCE_MS = 2500
 const GESTURE_HOLD_FRAMES = 4

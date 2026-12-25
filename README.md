@@ -1,6 +1,11 @@
 # Aphasia Aid
 
+[![CI](https://github.com/prashorstmeas/aphasia-aid/actions/workflows/ci.yml/badge.svg)](https://github.com/prashorstmeas/aphasia-aid/actions/workflows/ci.yml)
+[![Live PWA](https://img.shields.io/badge/Live%20PWA-prashorstmeas.github.io%2Faphasia--aid-145c63)](https://prashorstmeas.github.io/aphasia-aid/)
+
 **Author:** Prashorst (Eric) Meas
+
+**Live offline-first web app:** [prashorstmeas.github.io/aphasia-aid/](https://prashorstmeas.github.io/aphasia-aid/) *(communication boards, all five practice exercises, text-to-speech, and on-device MediaPipe gesture/expression cues run entirely in the browser; run the local server below with your own API key to enable the AI conversation companion).*
 
 A local-first web app (installable PWA) for people with aphasia or speech impairment, and the therapists/carers who support them. Includes an AI conversation companion (Claude) and on-device camera understanding of gestures and expression.
 
